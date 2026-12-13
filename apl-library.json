@@ -1,0 +1,20 @@
+{
+  "name": "openvr",
+  "package": "openvr",
+  "version": "1.0.0",
+  "title": "مكتبة openvr للغة APL",
+  "description": "مكتبة openvr للغة APL. كلمات عربية للغة APL تلف حزمة openvr.",
+  "entry": "openvr_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "openvr"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "openvr"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-openvr"
+}
