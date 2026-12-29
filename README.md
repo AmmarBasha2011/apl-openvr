@@ -1,3 +1,5 @@
+Last updated: 2026-12-13
+
 # مكتبة openvr للغة APL
 
 مكتبة openvr للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `openvr`.
